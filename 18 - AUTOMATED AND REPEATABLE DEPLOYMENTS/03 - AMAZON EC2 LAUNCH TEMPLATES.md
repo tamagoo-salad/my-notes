@@ -1,0 +1,32 @@
+#### Launch Templates
+- Create templates for EC2 instance launch requests
+	- Contain configuration information to launch EC2 instance
+	- Store launch parameters
+		- AMI ID
+		- Instance type
+		- Subnet
+		- Key pair
+- Specify the launch template to use when you launch instances
+- Launch templates enable you to create templates for launch requests. When you create a launch template, you can specify the following configurations:
+	- Instance type
+	- Subnet to launch the instance into 
+	- Key pair
+	- Security group
+- You can store launch parameters so that you do not have to specify them every time you launch an instance
+- When you create the launch template, you decide which launch options to include in the template. In addition, launch templates provide the following features:
+	- Enable you to preselect EC2 launch options
+	- Support versioning
+- Launch templates provide the following benefits:
+	- Streamline and simplify the launch process for EC2 Auto Scaling, Spot Fleet, Spot Instances, and On-Demand Instances
+	- Reduce the number of steps that are required to create an instance by capturing all launch parameters within one resource
+	- Make it easier to implement standards and best practices. As a result, you realize the following additional benefits
+		- Help in managing costs
+		- Improve security
+		- Minimize the risk of deployment errors
+
+#### Versions of launch template
+- You can create launch template versions
+	- Each version can have different launch parameters
+	- Use any version of the launch template
+	- Set any version of the launch template as a default version
+	- By default, the default template is the first version of the template
